@@ -5,6 +5,12 @@
 
 * **web:** rebuild web/dist with VERSION 1.21.4 — footer version mismatch ([ae2732a](https://github.com/danielvm-git/big-bolao/commit/ae2732a91f163be646a96e4c1e01004c57472f88))
 
+## [1.24.0] - 2026-11-30
+
+### Added
+
+- **analytics:** add Umami cookie-free tracking script ([c4dae4e](https://github.com/danielvm-git/big-bolao/commit/c4dae4e0070bf8ec20d6b51f190091f2f8f04d7c))
+
 ## [1.23.0] - 2026-11-30
 
 ### Added
