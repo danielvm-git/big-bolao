@@ -15,6 +15,18 @@ from bolao.logger import setup_logging, get_logger
 setup_logging()
 log = get_logger("bolao.app")
 
+if _sentry_dsn := os.getenv("SENTRY_DSN"):
+    try:
+        import sentry_sdk
+        sentry_sdk.init(
+            dsn=_sentry_dsn,
+            environment=os.getenv("BOLAO_ENV", "production"),
+            send_default_pii=False,
+            traces_sample_rate=0.0,
+        )
+    except Exception:
+        pass
+
 # Load env
 from dotenv import load_dotenv
 BOLAO_ENV = Path("/opt/bolao/.env")
