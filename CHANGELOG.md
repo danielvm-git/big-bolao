@@ -5,6 +5,12 @@
 
 * **web:** rebuild web/dist with VERSION 1.21.4 — footer version mismatch ([ae2732a](https://github.com/danielvm-git/big-bolao/commit/ae2732a91f163be646a96e4c1e01004c57472f88))
 
+## [1.23.0] - 2026-11-30
+
+### Added
+
+- **observability:** wire Bugsink via sentry-sdk when SENTRY_DSN is set ([cb40d50](https://github.com/danielvm-git/big-bolao/commit/cb40d50f4af3d0eabe83e1a040ed0fc69250270a))
+
 ## [1.22.2] - 2026-11-27
 
 ### Fixed
